@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espere! Oferta especial para você</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#f5b301;--gold2:#ffd65a;--ink:#0d0b09;--card:#17140f;--txt:#f3efe6;--muted:#b9b1a1;--green:#22c55e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Montserrat,Arial,sans-serif;background:var(--ink);color:var(--txt);line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+.bar{background:#1c1812;border-bottom:1px solid #2b251b;padding:12px 0;text-align:center;font-weight:700;font-size:14px}
+.bar b{color:var(--gold)}
+.prog{height:8px;background:#2b251b;border-radius:10px;margin:8px auto 0;max-width:420px;overflow:hidden}
+.prog i{display:block;height:100%;width:90%;background:linear-gradient(90deg,var(--gold),var(--gold2));animation:p 1.4s ease}
+@keyframes p{from{width:0}}
+.hero{padding:34px 0 10px;text-align:center}
+.pill{display:inline-block;background:rgba(245,179,1,.12);color:var(--gold);border:1px solid rgba(245,179,1,.35);padding:6px 14px;border-radius:30px;font-weight:800;font-size:12px;letter-spacing:1.5px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.1;font-weight:900;margin:16px 0 12px;letter-spacing:-.5px}
+h1 span{color:var(--gold)}
+.sub{color:var(--muted);font-size:17px;max-width:600px;margin:0 auto}
+.video{margin:26px auto 8px;max-width:340px;border-radius:18px;overflow:hidden;border:2px solid rgba(245,179,1,.5);box-shadow:0 20px 60px rgba(245,179,1,.15);background:#000}
+.video video{width:100%;display:block;aspect-ratio:9/16}
+.cap{text-align:center;color:var(--muted);font-size:13px;margin-bottom:10px}
+.cap b{color:var(--gold)}
+section{padding:34px 0}
+h2{font-size:clamp(22px,4.6vw,30px);font-weight:900;line-height:1.2;margin-bottom:14px;text-align:center}
+h2 span{color:var(--gold)}
+.pain{background:var(--card);border-radius:16px;padding:22px;border:1px solid #2b251b}
+.pain p{margin-bottom:10px;font-size:16px}
+.pain p:last-child{margin:0}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.strip img{width:100%;aspect-ratio:9/14;object-fit:cover;border-radius:12px;border:1px solid #2b251b}
+.item{display:flex;gap:14px;background:var(--card);border:1px solid #2b251b;border-radius:14px;padding:16px;margin-bottom:12px;align-items:flex-start}
+.ico{flex:0 0 46px;height:46px;border-radius:12px;background:rgba(245,179,1,.14);display:flex;align-items:center;justify-content:center;font-size:24px}
+.item h3{font-size:16.5px;font-weight:800;margin-bottom:3px}
+.item p{color:var(--muted);font-size:14.5px}
+.val{margin-left:auto;white-space:nowrap;color:var(--muted);font-size:13px;text-decoration:line-through;padding-left:8px}
+.bonus{display:inline-block;background:var(--gold);color:#111;font-size:10.5px;font-weight:900;padding:2px 8px;border-radius:6px;margin-bottom:5px;letter-spacing:.5px}
+.offer{background:linear-gradient(180deg,#1f1a10,#141109);border:2px solid var(--gold);border-radius:22px;padding:28px 22px;text-align:center;box-shadow:0 0 0 6px rgba(245,179,1,.07)}
+.offer .from{color:var(--muted);font-size:17px}
+.offer .from s{color:#e57373}
+.offer .price{font-size:clamp(52px,13vw,72px);font-weight:900;line-height:1;margin:6px 0;color:#fff}
+.offer .price small{font-size:24px;vertical-align:top;margin-right:4px}
+.offer .note{color:var(--muted);font-size:14px;margin-bottom:18px}
+.off{display:inline-block;background:var(--green);color:#04140a;font-weight:900;padding:5px 12px;border-radius:8px;font-size:13px;margin-bottom:8px}
+.btn{display:block;width:100%;border:0;cursor:pointer;background:linear-gradient(180deg,#2ee36f,#16a34a);color:#fff;font-family:inherit;font-weight:900;font-size:clamp(17px,4.4vw,21px);padding:20px 16px;border-radius:14px;text-transform:uppercase;letter-spacing:.3px;box-shadow:0 10px 30px rgba(34,197,94,.35);animation:pulse 2s infinite;text-decoration:none;line-height:1.25}
+.btn small{display:block;font-size:12.5px;font-weight:700;text-transform:none;opacity:.9;margin-top:4px}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.no{display:block;margin:16px auto 0;color:#8f877a;font-size:13.5px;text-decoration:underline;cursor:pointer;background:none;border:0;font-family:inherit;max-width:520px;line-height:1.4}
+.safe{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px;color:var(--muted);font-size:12.5px}
+.safe span{background:#1c1812;border:1px solid #2b251b;padding:6px 10px;border-radius:8px}
+.guar{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid #2b251b;border-radius:16px;padding:20px}
+.seal{flex:0 0 84px;height:84px;border-radius:50%;border:3px dashed var(--gold);display:flex;align-items:center;justify-content:center;text-align:center;font-weight:900;color:var(--gold);font-size:13px;line-height:1.1}
+.faq details{background:var(--card);border:1px solid #2b251b;border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.faq summary{font-weight:800;cursor:pointer;font-size:15.5px}
+.faq p{color:var(--muted);margin-top:8px;font-size:14.5px}
+footer{text-align:center;color:#6e675b;font-size:12px;padding:30px 0 40px}
+.reveal{opacity:0;transform:translateY(18px);transition:.6s ease}
+.reveal.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="wrap">⚠️ <b>Espere!</b> Seu pedido ainda não foi finalizado. Não feche esta página.
+<div class="prog"><i></i></div></div></div>
+
+<div class="wrap">
+<div class="hero">
+ <span class="pill">OFERTA ÚNICA · SÓ NESTA PÁGINA</span>
+ <h1>Você já sabe fazer vídeos com IA.<br>Agora receba <span>50 histórias prontas</span> que fazem as pessoas chorarem e compartilharem.</h1>
+ <p class="sub">Roteiros, prompts cena por cena, legendas, textos de post e o editor que deixa tudo profissional. Você só copia, cola e posta.</p>
+ <div class="video"><video controls playsinline preload="metadata" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_3KSpZhmMHtRbildA89ggzKa2ANv/91465607-3cba-497d-9c63-8dc21bb1d09c.jpg"><source src="https://d2ol7oe51mr4n9.cloudfront.net/user_3KSpZhmMHtRbildA89ggzKa2ANv/2ab5c8bf-9791-48a4-85db-0e9398f56ef0.mp4" type="video/mp4"></video></div>
+ <p class="cap">▶ Dê o play. <b>Este vídeo foi feito com a história nº 01 do kit.</b></p>
+</div>
+
+<section class="reveal">
+ <h2>O problema não é a ferramenta.<br><span>É saber o que contar.</span></h2>
+ <div class="pain">
+  <p>😩 Você abre o Higgsfield e trava: <b>“que vídeo eu faço hoje?”</b></p>
+  <p>😩 Gasta créditos testando ideias que ninguém assiste.</p>
+  <p>😩 Os rostos mudam de uma cena para outra e o vídeo fica com cara de IA.</p>
+  <p>✅ Os vídeos que passam de <b>10 milhões de visualizações</b> seguem uma fórmula. Ela está pronta, aplicada em 50 histórias, esperando você.</p>
+ </div>
+ <div class="strip">
+  <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3KSpZhmMHtRbildA89ggzKa2ANv/0fbc0310-a04f-4fa6-819c-5f5c193d3b22.jpg" alt="Cena do vídeo">
+  <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3KSpZhmMHtRbildA89ggzKa2ANv/45bd896b-507f-4901-af68-8e4ebe645ba3.jpg" alt="Cena do vídeo">
+  <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3KSpZhmMHtRbildA89ggzKa2ANv/9d5bb5f6-7c87-4bf5-893b-0ac166897c6e.jpg" alt="Cena do vídeo">
+ </div>
+</section>
+
+<section class="reveal">
+ <h2>Tudo o que você recebe no<br><span>Kit Vídeo Viral com IA</span></h2>
+ <div class="item"><div class="ico">📚</div><div><h3>50 Histórias Virais Prontas</h3><p>Pai, mãe, avós, fé, superação e bondade. Cada uma com gancho, 6 cenas, prompts em inglês prontos para colar, legendas na tela e texto do post.</p></div><div class="val">R$ 147</div></div>
+ <div class="item"><div class="ico">🎬</div><div><h3>DIEGO EDITOR IA PRO, acesso vitalício</h3><p>O editor que coloca legendas animadas, efeitos e cenas profissionais nos seus vídeos, direto do celular.</p></div><div class="val">R$ 49,90</div></div>
+ <div class="item"><div class="ico">🧠</div><div><h3>A Fórmula dos 5 Gatilhos Virais</h3><p>A estrutura por trás dos vídeos emocionais que explodem. Com ela, você cria suas próprias histórias.</p></div><div class="val">R$ 37</div></div>
+ <div class="item"><div class="ico">💰</div><div><h3>Guia Higgsfield Econômico</h3><p>Qual modelo usar, quanto custa cada cena e como fazer um vídeo de 1 minuto gastando pouco, mantendo o mesmo rosto do começo ao fim.</p></div><div class="val">R$ 27</div></div>
+ <div class="item"><div><span class="bonus">BÔNUS</span><h3>📅 Calendário de 30 dias de postagem</h3><p>O que postar em cada dia do mês, mais o checklist antes de publicar.</p></div><div class="val">R$ 19,90</div></div>
+ <div class="item"><div><span class="bonus">BÔNUS</span><h3>🎯 Pack 100 Ganchos Virais</h3><p>100 primeiras frases testadas para prender a atenção nos 2 primeiros segundos.</p></div><div class="val">R$ 19,90</div></div>
+</section>
+
+<section class="reveal" id="oferta">
+ <div class="offer">
+  <span class="off">67% DE DESCONTO · SÓ AGORA</span>
+  <div class="from">Valor total: <s>R$ 297,00</s></div>
+  <div class="price"><small>R$</small>97</div>
+  <div class="note">à vista ou parcelado no cartão · pagamento em 1 clique, sem digitar os dados de novo</div>
+
+  <div id="kiwify-upsell-Sjdbjp5" data-upsell-url="" data-downsell-url="https://diego1508vida-afk.github.io/kit-video-viral/downsell/">
+  <button class="btn" id="kiwify-upsell-trigger-Sjdbjp5">✅ Sim! Quero o Kit Vídeo Viral por R$ 97<small>Adicionar ao meu pedido com 1 clique</small></button>
+
+  <div class="no" id="kiwify-upsell-cancel-trigger-Sjdbjp5">Não, obrigado. Prefiro continuar travando na hora de criar e gastar créditos testando ideias sozinho.</div>
+  </div>
+
+  <div class="safe"><span>🔒 Pagamento seguro Kiwify</span><span>⚡ Acesso imediato</span><span>✅ 7 dias de garantia</span></div>
+ </div>
+</section>
+
+<section class="reveal">
+ <div class="guar"><div class="seal">7 DIAS<br>DE<br>GARANTIA</div><div><h3 style="font-weight:900;margin-bottom:4px">Risco zero para você</h3><p style="color:var(--muted)">Se em até 7 dias você achar que o kit não vale o que pagou, é só pedir o reembolso pela Kiwify e você recebe 100% do seu dinheiro de volta. Sem perguntas.</p></div></div>
+</section>
+
+<section class="reveal faq">
+ <h2>Perguntas frequentes</h2>
+ <details><summary>Preciso pagar de novo o cartão?</summary><p>Não. O pagamento é feito com 1 clique, usando os mesmos dados da compra que você acabou de fazer.</p></details>
+ <details><summary>Como recebo o kit?</summary><p>O acesso chega no mesmo e-mail da sua compra, junto com o guia. O editor é liberado pelo seu e-mail de compra.</p></details>
+ <details><summary>Funciona no celular?</summary><p>Sim. Os prompts são para copiar e colar no Higgsfield, e o editor funciona direto no navegador do celular.</p></details>
+ <details><summary>Preciso saber inglês?</summary><p>Não. Os prompts já vêm prontos em inglês (a IA entende melhor assim). Você só copia e cola. Toda a explicação está em português.</p></details>
+ <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Pediu, recebeu o dinheiro de volta.</p></details>
+</section>
+
+<section style="padding-top:0">
+ <a href="#oferta" class="btn" style="text-align:center">Quero o kit por R$ 97<small>Oferta válida somente nesta página</small></a>
+</section>
+</div>
+
+<footer>© Diego Oliveira · Kit Vídeo Viral com IA<br>Esta oferta não aparece em nenhum outro lugar.</footer>
+
+<script>
+(function(){var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');o.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){o.observe(el)});})();
+</script>
+<!-- Script obrigatório da Kiwify (upsell de 1 clique) -->
+<script src="https://snippets.kiwify.com/upsell-v2/upsell.min.js"></script>
+</body>
+</html>
